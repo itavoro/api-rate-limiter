@@ -1,0 +1,62 @@
+{
+  "properties": [
+    {
+      "name": "rate-limiter.algorithms.token-bucket.capacity",
+      "type": "java.lang.Integer",
+      "description": "Token bucket capacity for rate limiting",
+      "defaultValue": 100
+    },
+    {
+      "name": "rate-limiter.algorithms.token-bucket.refill-rate",
+      "type": "java.lang.Double",
+      "description": "Token bucket refill rate per second",
+      "defaultValue": 10
+    },
+    {
+      "name": "rate-limiter.algorithms.sliding-window.window-size",
+      "type": "java.lang.Integer",
+      "description": "Sliding window size in seconds",
+      "defaultValue": 60
+    },
+    {
+      "name": "rate-limiter.algorithms.sliding-window.max-requests",
+      "type": "java.lang.Integer",
+      "description": "Maximum requests in sliding window",
+      "defaultValue": 100
+    },
+    {
+      "name": "rate-limiter.algorithms.fixed-window.window-size",
+      "type": "java.lang.Integer",
+      "description": "Fixed window size in seconds",
+      "defaultValue": 60
+    },
+    {
+      "name": "rate-limiter.algorithms.fixed-window.max-requests",
+      "type": "java.lang.Integer",
+      "description": "Maximum requests in fixed window",
+      "defaultValue": 100
+    },
+    {
+      "name": "hazelcast.cluster-name",
+      "type": "java.lang.String",
+      "description": "Hazelcast cluster name",
+      "defaultValue": "api-gateway-cluster"
+    },
+    {
+      "name": "hazelcast.network.port",
+      "type": "java.lang.Integer",
+      "description": "Hazelcast network port",
+      "defaultValue": 5701
+    },
+    {
+      "name": "backend.service-a-url",
+      "type": "java.lang.String",
+      "description": "Backend service A URL"
+    },
+    {
+      "name": "backend.service-b-url",
+      "type": "java.lang.String",
+      "description": "Backend service B URL"
+    }
+  ]
+}
